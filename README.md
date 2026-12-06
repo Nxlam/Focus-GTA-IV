@@ -1,6 +1,6 @@
 Mod này bê y nguyên cơ chế Focus và kho đồ của GTA VI sang GTA IV
 
-Hướng dẫn cách cài đặt
+Hướng dẫn cách cài đặt:
 
 
 B1: Giải nén
