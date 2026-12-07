@@ -20,8 +20,8 @@ B2: Giải nén file Focus V1/V2
 B3: Copy tất cả các mục vừa được giải nén và paste thẳng vào thư mục chứa GTA IV.exe
 
 
-Lưu ý: V1 là bản dành cho gam gốc tiếng anh không việt hoá còn V2 là bản dành cho việt hoá của mình, hãy chọn đúng bản.
+Lưu ý: V1 là bản dành cho game gốc tiếng anh không việt hoá còn V2 là bản dành cho việt hoá của mình, hãy chọn đúng bản.
 
-Các bạn có thể tuỳ chọn chỉnh thời gian, tốc độ hồi v.v trong Gunplay.ini
+Các bạn có thể tuỳ chọn chỉnh thời gian, tốc độ, v.v trong Gunplay.ini
 
 
